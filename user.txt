@@ -1,0 +1,11 @@
+**ADMINISTRADOR**
+
+user: admin
+clave: fabiunlz
+
+
+**CLIENTE**
+
+user: cliente
+clave: 123456
+
